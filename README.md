@@ -33,6 +33,10 @@ remembers the last station and volume.
 - HW-040 rotary encoder
 - Case: `case/base.stl` and `case/lid.stl`, about 76 x 54 x 25 mm
 
+![The electronics outside the case: ESP32-S3 board, knob, display and audio board on a perfboard](images/inside.jpg)
+
+The electronics on a perfboard, with the lid and screws behind.
+
 ## Wiring
 
 | Part | Pin | ESP32-S3 |
