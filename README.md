@@ -4,6 +4,10 @@ A small internet radio that only plays [NTS](https://www.nts.live): the two live
 channels and 16 Infinite Mixtapes. Built with an ESP32-S3, a small OLED display,
 one knob and a 3D-printed case. Any phone on the same WiFi can be the remote.
 
+[![The radio in use: browsing stations and changing the volume](images/radio.webp)](images/radio.mp4)
+
+[Watch the full video](images/radio.mp4) (1 minute, no sound)
+
 | Case | Web remote |
 |---|---|
 | ![3D model of the case](images/case.png) | <img src="images/web-remote.png" alt="Web remote on a phone" width="260"> |

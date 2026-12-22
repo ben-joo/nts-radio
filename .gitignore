@@ -3,3 +3,9 @@ secrets.h
 build/
 .pio/
 .vscode/
+
+# original phone recordings and photos: large, and they contain the location
+*.mov
+*.MOV
+*.heic
+*.HEIC
